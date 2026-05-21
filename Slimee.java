@@ -1,4 +1,4 @@
-public class Slimee extends Musuhh {
+public class Slimee extends Musuhh implements bisaloot {
     public Slimee() {
         super("Slimee Asam", 50);
     }
@@ -9,4 +9,8 @@ public class Slimee extends Musuhh {
     public void serangPemain(){
         System.out.println(this.namaMusuhh + "melompat dan meyiram cairan asam! Player -15 HP");
 }
+    @Override
+    public void jatuhkanItem() {
+        System.out.println(this.namaMusuhh + " menjatuhkan sebuah botol cairan asam! Player -5 HP");
+    }
 }

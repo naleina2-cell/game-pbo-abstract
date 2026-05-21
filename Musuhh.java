@@ -1,4 +1,5 @@
-public abstract class Musuhh {
+import java.io.Serializable; 
+public abstract class Musuhh implements Serializable {
     protected String namaMusuhh;
     protected int health_Point;
 
@@ -13,5 +14,7 @@ public abstract class Musuhh {
     }
     public abstract void serangPemain();
     public abstract void suarakhas();
-    
+    public void jatuhkanItem() {
+        System.out.println(this.namaMusuhh + " tidak menjatuhkan item apapun.");
+    }
 }

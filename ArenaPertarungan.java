@@ -28,6 +28,10 @@ public class ArenaPertarungan {
                 System.out.print("Masukkan kekuatan serangan Anda (10-100): ");
                 int power = input.nextInt();
 
+                if (power < 10 || power > 100) {
+                    throw new SeranganTidakValidException("Kekuatan serangan harus antara 10 dan 100. Nilai yang dimasukkan: " + power);
+                }
+
                 System.out.println("\nPilih tipe balasan monster:");
                 System.out.println("1. Serangan Fisik");
                 System.out.println("2. Serangan Sihir");
@@ -35,6 +39,8 @@ public class ArenaPertarungan {
                 int tipeBalasan = input.nextInt();
                 
             }
+        } catch (SeranganTidakValidException e) {
+            System.out.println("Kesalahan: " + e.getMessage());
         }
     }
 }
